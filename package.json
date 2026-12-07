@@ -1,0 +1,31 @@
+{
+  "name": "aurelius-lite",
+  "version": "0.1.0",
+  "description": "A minimal, provider-agnostic multi-agent orchestration core: one orchestrator, domain managers, and specialists, with an event log that reports failures as failures.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "aurelius": "./aurelius.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node aurelius.mjs run \"research and build a small landing page for the launch\""
+  },
+  "keywords": [
+    "agents",
+    "orchestration",
+    "multi-agent",
+    "llm",
+    "anthropic",
+    "openai-compatible"
+  ],
+  "files": [
+    "aurelius.mjs",
+    "teams.json",
+    "README.md",
+    "LICENSE"
+  ]
+}
