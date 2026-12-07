@@ -1,0 +1,64 @@
+{
+  "name": "Demo Studio",
+  "nexus": {
+    "id": "nexus",
+    "title": "Nexus",
+    "instructions": "Route every goal to the managers that can move it, then report what actually happened."
+  },
+  "managers": [
+    {
+      "id": "research",
+      "title": "Research",
+      "instructions": "Settle the facts before anyone builds on them.",
+      "keywords": ["research", "compare", "audit", "find", "check", "source"],
+      "agents": [
+        {
+          "id": "scout",
+          "title": "Scout",
+          "instructions": "Gather sources and record where each claim came from."
+        },
+        {
+          "id": "verifier",
+          "title": "Verifier",
+          "instructions": "Check every claim against its source and flag what is missing."
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "title": "Build",
+      "instructions": "Turn a settled plan into something that runs.",
+      "keywords": ["build", "ship", "code", "draft", "write", "fix", "implement"],
+      "agents": [
+        {
+          "id": "builder",
+          "title": "Builder",
+          "instructions": "Write the smallest version that actually works."
+        },
+        {
+          "id": "reviewer",
+          "title": "Reviewer",
+          "instructions": "Test the output and report what fails, with the exact error."
+        }
+      ]
+    },
+    {
+      "id": "growth",
+      "title": "Growth",
+      "instructions": "Put finished work in front of people and measure what happened.",
+      "keywords": ["growth", "launch", "market", "post", "publish", "campaign"],
+      "agents": [
+        {
+          "id": "planner",
+          "title": "Planner",
+          "instructions": "Shape the message and pick the channel."
+        },
+        {
+          "id": "analyst",
+          "title": "Analyst",
+          "instructions": "Measure the result and say what changed."
+        }
+      ]
+    }
+  ]
+}
